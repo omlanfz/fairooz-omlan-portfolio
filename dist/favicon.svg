@@ -1,0 +1,35 @@
+<!-- <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M48 24L56 32L48 40" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 24L8 32L16 40" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 12L24 52" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg> -->
+
+<!-- <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="16" fill="#1C1B20"/>
+  <path d="M22 18H42V46H22V18Z" stroke="#D1D5DB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 28H32" stroke="#D1D5DB" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 28L42 38" stroke="#D1D5DB" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 38L42 48" stroke="#D1D5DB" stroke-width="4" stroke-linecap="round"/>
+</svg> -->
+
+<!-- <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="16" fill="#1C1B20"/>
+  <rect x="12" y="12" width="40" height="40" rx="8" stroke="#D1D5DB" stroke-width="2"/>
+  <path d="M18 20L28 20L24 24L28 28" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 20H46" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 34H46" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round"/>
+</svg> -->
+
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="16" fill="#1C1B20"/>
+  <rect x="12" y="12" width="40" height="40" rx="8" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="20" y="32" font-family="monospace" font-size="20" fill="#4FD1C5">Fz</text>
+  <path d="M20 40H44" stroke="#D1D5DB" stroke-width="2" stroke-linecap="round"/>
+</svg>
+
+<!-- <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="16" fill="#1C1B20"/>
+  <path d="M18 18H40V32H28V46" stroke="#4FD1C5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 18H24L46 46H24" stroke="#4FD1C5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg> -->
+
